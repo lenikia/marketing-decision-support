@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project datasets
+data/
+
+# Local database
+database/
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual environment
+.venv/
+
+# macOS system files
+.DS_Store
+
+# Streamlit credentials
+.streamlit/secrets.toml
